@@ -48,10 +48,8 @@ You can explore the live version of this project by clicking on the gif:
 ## Feel free to connect with me!
 
 <p align="center">
-  <a href="mailto:sparsh.officialwork@gmail.com">
+  <a href="mailto:asshwanirawat625@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-sparsh.officialwork@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge" />
   </a>
-  <a href="https://www.linkedin.com/in/sparshsoni">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
-  </a>
+  <a href="https://www.linkedin.com/in/ashwani-rawat25">
 </p>
